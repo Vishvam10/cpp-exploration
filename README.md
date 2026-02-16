@@ -13,7 +13,6 @@ Examples exploring C++ smart pointers:
 - `weak.cpp` — `weak_ptr` usage  
 - `shared_and_weak.cpp` — mixing `shared_ptr` & `weak_ptr`  
 - `without.cpp` — raw pointers / manual memory  
-- `a.out` — compiled binaries (can ignore)
 
 ### TODO
 
